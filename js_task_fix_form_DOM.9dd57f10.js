@@ -1,0 +1,2 @@
+"use strict";document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("form").forEach(function(e){e.querySelectorAll("input").forEach(function(e){var t=e.parentElement,n=document.createElement("label");n.classList.add("field-label"),n.setAttribute("for",e.id);var r=e.name.charAt(0).toUpperCase()+e.name.slice(1);n.textContent=r,t.insertBefore(n,e),e.setAttribute("placeholder",r)})})});
+//# sourceMappingURL=js_task_fix_form_DOM.9dd57f10.js.map
